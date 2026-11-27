@@ -1,12 +1,3 @@
-﻿# Mansik Santulan Score 🧠
-
-Student ke daily habits (screen time, sleep, stress, etc.) se **mental health score (0–10)** predict karne wala ML web app.
-
-> ⚠️ Sirf informational purpose ke liye hai, clinical assessment nahi.
-
-🔗 **Live demo:** [add frontend link]
-🔗 **API:** https://mansik-santulan-score.onrender.com
-
 ## Features
 - 12 inputs: age, gender, country, academic level, platform, purpose, screen time, unlocks, study/sleep/physical activity hours, stress level
 - ML model se 0–10 score + band (strained / balanced / strong)
@@ -56,6 +47,3 @@ Phir `index.html` browser me khol (`script.js` me `API_BASE` local URL pe set ka
 - Algorithm: [e.g. Random Forest / Linear Regression, notebook se dekh]
 - Metrics: [R² / MAE]
 - Dataset: Student Social Media & Mental Health Impact (CSV)
-
-## Credits
-M
